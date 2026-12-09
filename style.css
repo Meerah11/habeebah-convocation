@@ -280,9 +280,15 @@ body {
 }
 
 .gallery-container img {
+    width: 100%;
+    height: auto;
+    max-height: 400px;
     object-fit: contain;
-    object-position: center center;
-    height: 300px;
+    object-position: center;
+    border-radius: 15px;
+    background: #fce4ec;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+
 }
 .photo-gallery h2 {
     font-family: 'Brush Script MT', ;
